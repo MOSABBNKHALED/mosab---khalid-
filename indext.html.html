@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصعب خالد الخريشا - السيرة الذاتية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.1);
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .header .title {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .contact-item i {
+            font-size: 1.1rem;
+        }
+
+        /* Content */
+        .content {
+            padding: 2rem;
+        }
+
+        .section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #667eea;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section-title i {
+            font-size: 1.5rem;
+        }
+
+        /* About */
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 2;
+            color: #555;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-item {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 8px;
+            border-right: 4px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .skill-item:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .skill-item i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-name {
+            font-weight: 600;
+            color: #333;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        .skill-level {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* Courses */
+        .course-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .course-item {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-right: 5px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .course-item:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .course-header {
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .course-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .course-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.3rem;
+        }
+
+        .course-provider {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .course-description {
+            color: #666;
+            margin-bottom: 0.8rem;
+            line-height: 1.8;
+        }
+
+        .course-meta {
+            display: flex;
+            gap: 1.5rem;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .course-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        /* Experience */
+        .experience-item {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            border-right: 5px solid #667eea;
+        }
+
+        .experience-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .experience-company {
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+        }
+
+        .experience-description {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .experience-description ul {
+            margin-right: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .experience-description li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: #667eea;
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                margin: 0;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+
+            .content {
+                padding: 1.5rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>مصعب خالد الخريشا</h1>
+            <p class="title">مطور مواقع ويب | مساعد في تطوير المواقع والتطبيقات</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>mm33692325@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>+962 78 052 3097</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>عمان، الأردن</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- About Me -->
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-user"></i>
+                    نبذة عني
+                </h2>
+                <p class="about-text">
+                    مطور مواقع ويب طموح ومتحمس للتعلم والتطوير المستمر. أمتلك مهارات في تطوير المواقع باستخدام HTML، CSS، JavaScript، وPython. أسعى دائماً لتطوير مهاراتي وتعلم تقنيات جديدة لتقديم أفضل الحلول البرمجية. أتميز بالدقة في العمل والسرعة في إنجاز المهام، مع القدرة على العمل ضمن فريق أو بشكل مستقل.
+                </p>
+            </div>
+
+            <!-- Skills -->
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-code"></i>
+                    المهارات التقنية
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fab fa-html5"></i>
+                        <span class="skill-name">HTML5</span>
+                        <span class="skill-level">بناء هيكل المواقع</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt"></i>
+                        <span class="skill-name">CSS3</span>
+                        <span class="skill-level">تصميم وتنسيق المواقع</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js-square"></i>
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-level">البرمجة التفاعلية</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-python"></i>
+                        <span class="skill-name">Python</span>
+                        <span class="skill-level">البرمجة وتطوير التطبيقات</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-keyboard"></i>
+                        <span class="skill-name">إدخال البيانات</span>
+                        <span class="skill-level">بدقة وسرعة عالية</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-file-word"></i>
+                        <span class="skill-name">الطباعة والكتابة</span>
+                        <span class="skill-level">بدقة واحترافية</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Courses -->
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-graduation-cap"></i>
+                    الدورات التدريبية
+                </h2>
+                <div class="course-list">
+                    <div class="course-item">
+                        <div class="course-header">
+                            <div class="course-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <div>
+                                <h3 class="course-title">دورة HTML و CSS</h3>
+                                <p class="course-provider">تطوير مواقع الويب</p>
+                            </div>
+                        </div>
+                        <p class="course-description">
+                            دورة شاملة في تعلم HTML5 و CSS3 لبناء وتصميم مواقع الويب الحديثة والمتجاوبة مع جميع الأجهزة
+                        </p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-certificate"></i> معتمد</span>
+                            <span><i class="fas fa-clock"></i> 30 ساعة تدريبية</span>
+                        </div>
+                    </div>
+
+                    <div class="course-item">
+                        <div class="course-header">
+                            <div class="course-icon">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <div>
+                                <h3 class="course-title">دورة JavaScript</h3>
+                                <p class="course-provider">البرمجة التفاعلية</p>
+                            </div>
+                        </div>
+                        <p class="course-description">
+                            تعلم أساسيات ومتقدمات JavaScript لإضافة التفاعل والحركة للمواقع وبناء تطبيقات ويب ديناميكية
+                        </p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-certificate"></i> معتمد</span>
+                            <span><i class="fas fa-clock"></i> 35 ساعة تدريبية</span>
+                        </div>
+                    </div>
+
+                    <div class="course-item">
+                        <div class="course-header">
+                            <div class="course-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <div>
+                                <h3 class="course-title">دورة Python البرمجية</h3>
+                                <p class="course-provider">البرمجة بلغة Python</p>
+                            </div>
+                        </div>
+                        <p class="course-description">
+                            دورة متكاملة في تعلم لغة Python من الأساسيات إلى المستوى المتقدم، مع التركيز على تطوير التطبيقات والبرامج
+                        </p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-certificate"></i> معتمد</span>
+                            <span><i class="fas fa-clock"></i> 40 ساعة تدريبية</span>
+                        </div>
+                    </div>
+
+                    <div class="course-item">
+                        <div class="course-header">
+                            <div class="course-icon">
+                                <i class="fas fa-keyboard"></i>
+                            </div>
+                            <div>
+                                <h3 class="course-title">دورة إدخال البيانات</h3>
+                                <p class="course-provider">مهارات الحاسوب</p>
+                            </div>
+                        </div>
+                        <p class="course-description">
+                            دورة متخصصة في إدخال البيانات بدقة وسرعة عالية، مع التدريب على برامج Microsoft Office والأدوات المكتبية
+                        </p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-certificate"></i> معتمد</span>
+                            <span><i class="fas fa-clock"></i> 20 ساعة تدريبية</span>
+                        </div>
+                    </div>
+
+                    <div class="course-item">
+                        <div class="course-header">
+                            <div class="course-icon">
+                                <i class="fas fa-file-word"></i>
+                            </div>
+                            <div>
+                                <h3 class="course-title">دورة الطباعة والكتابة السريعة</h3>
+                                <p class="course-provider">مهارات الطباعة</p>
+                            </div>
+                        </div>
+                        <p class="course-description">
+                            تطوير مهارات الطباعة السريعة والدقيقة على لوحة المفاتيح باللغتين العربية والإنجليزية
+                        </p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-certificate"></i> معتمد</span>
+                            <span><i class="fas fa-clock"></i> 15 ساعة تدريبية</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience -->
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-briefcase"></i>
+                    الخبرات العملية
+                </h2>
+                <div class="experience-item">
+                    <h3 class="experience-title">مساعد في تطوير المواقع والتطبيقات</h3>
+                    <p class="experience-company">العمل الحر - Freelance</p>
+                    <div class="experience-description">
+                        <ul>
+                            <li>المساعدة في تطوير وتصميم مواقع الويب باستخدام HTML، CSS، وJavaScript</li>
+                            <li>كتابة أكواد Python لتطوير تطبيقات بسيطة وحل المشكلات البرمجية</li>
+                            <li>إدخال البيانات ومعالجتها بدقة وسرعة عالية</li>
+                            <li>الطباعة والكتابة بشكل احترافي للمستندات والتقارير</li>
+                            <li>التعاون مع الفريق لإنجاز المشاريع في الوقت المحدد</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Skills -->
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-star"></i>
+                    مهارات إضافية
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fas fa-users"></i>
+                        <span class="skill-name">العمل الجماعي</span>
+                        <span class="skill-level">التعاون مع الفريق</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-clock"></i>
+                        <span class="skill-name">إدارة الوقت</span>
+                        <span class="skill-level">الالتزام بالمواعيد</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <span class="skill-name">حل المشكلات</span>
+                        <span class="skill-level">التفكير الإبداعي</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-book-reader"></i>
+                        <span class="skill-name">التعلم المستمر</span>
+                        <span class="skill-level">تطوير الذات</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2024 مصعب خالد الخريشا - جميع الحقوق محفوظة</p>
+            <div class="social-links">
+                <a href="https://wa.me/962780523097" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://instagram.com/musab_alkhreisha" title="انستقرام"><i class="fab fa-instagram"></i></a>
+                <a href="https://snapchat.com/add/musab_alkhreisha" title="سناب شات"><i class="fab fa-snapchat-ghost"></i></a>
+                <a href="https://linkedin.com/in/musab-alkhreisha" title="لينكد إن"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/musab-alkhreisha" title="جيت هاب"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
